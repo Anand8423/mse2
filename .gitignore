@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build
+build/
+
+# Misc
+.DS_Store
+*.log
